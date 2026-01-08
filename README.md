@@ -290,12 +290,6 @@ expo build:android -t app-bundle
 expo url:apk
 ```
 
-**Publicar en Google Play:**
-
-1. Crear cuenta de desarrollador en Google Play Console
-2. Build con `expo build:android -t app-bundle`
-3. Subir el `.aab` a Google Play Console
-4. Completar información y publicar
 
 ---
 
@@ -550,4 +544,4 @@ Tu aplicación de clasificación de enfermedades de plantas está lista.
 2. Ejecuta el frontend
 3. ¡Empieza a clasificar plantas! 🌿
 
-**¡Buena suerte con tu aplicación!** 🚀
+
