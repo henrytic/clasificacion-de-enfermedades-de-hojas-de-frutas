@@ -526,14 +526,7 @@ Este proyecto es de código abierto y está disponible bajo la licencia MIT.
 
 ---
 
-## 👨‍💻 Soporte
 
-¿Necesitas ayuda? Abre un issue en GitHub o contacta:
-
-- Email: tu-email@example.com
-- GitHub: @tu-usuario
-
----
 
 ## 🎉 ¡Listo para Usar!
 
